@@ -1,0 +1,46 @@
+* Welcome to Neorg!
+  This is a sample document to get you started.
+  Neorg files use the .norg extension.
+
+** How to use this file
+   This file is a Neorg file. You can open it in Neovim to see the syntax highlighting and features.
+   You can navigate between the different sections using the `]]` and `[[` keybindings to move between headings.
+
+* Headings
+  Headings are created with asterisks. More asterisks mean a lower level heading.
+
+** This is a level 2 heading
+*** This is a level 3 heading
+**** This is a level 4 heading
+
+* Lists
+  You can create unordered lists with `-` and ordered lists with `~`.
+
+- This is an unordered list item.
+- Another item.
+  - A nested item.
+
+~ This is an ordered list item.
+~ Another item.
+  ~ A nested item.
+
+* Todos
+  You can create todo items with `-` and `()`.
+
+- ( ) This is an incomplete todo item.
+- (x) This is a completed todo item.
+- (@) This is a pending todo item.
+
+* Links
+  You can create links to other files or websites.
+
+- [[https://github.com/nvim-neorg/neorg][Neorg on GitHub]]
+- [[~/notes/another-file.norg][A link to another file]]
+
+* Code blocks
+  You can create code blocks with `---`.
+
+--- lua
+  print("Hello, from a Lua code block!")
+---
+

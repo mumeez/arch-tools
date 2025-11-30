@@ -1,0 +1,23 @@
+return {
+  "nvim-neorg/neorg",
+  dependencies = {
+    "nvim-lua/plenary.nvim",
+    "nvim-treesitter/nvim-treesitter",
+  },
+  config = function()
+    require("neorg").setup {
+      load = {
+        ["core.defaults"] = {}, -- Loads default behaviour
+        ["core.concealer"] = {}, -- Adds pretty icons to your documents
+        ["core.dirman"] = { -- Manages Neorg workspaces
+          config = {
+            workspaces = {
+              notes = "/home/mumeez/.config/nvim/notes",
+            },
+          },
+        },
+      },
+    }
+  end,
+  ft = "norg",
+}
